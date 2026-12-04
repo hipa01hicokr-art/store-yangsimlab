@@ -254,5 +254,21 @@
  {
   "title": "임차인화재보험",
   "slug": "tenant-fire"
+ },
+ {
+  "title": "체육시설배상책임보험",
+  "slug": "sports-facility-liability"
+ },
+ {
+  "title": "시설물배상책임보험",
+  "slug": "facility-structure-liability"
+ },
+ {
+  "title": "소상공인화재보험",
+  "slug": "small-business-fire"
+ },
+ {
+  "title": "상가주택화재보험",
+  "slug": "mixed-use-house-fire"
  }
 ]
